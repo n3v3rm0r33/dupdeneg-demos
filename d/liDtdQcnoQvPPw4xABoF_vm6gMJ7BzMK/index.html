@@ -2,6 +2,7 @@
 
 
 
+
 <!doctype html>
 <html lang="uk">
 <head>
@@ -20,6 +21,7 @@
   <link rel="stylesheet" href="assets/site.css">
   
   <script src="assets/gallery.js" defer></script>
+  <script src="assets/reviews.js" defer></script>
   
 </head>
 <body>
@@ -44,7 +46,7 @@
     <section class="hero container" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow"><span class="square" aria-hidden="true"></span>Автосервіс · Київська</p>
-        <h1 id="hero-title">VAG Service<span class="period" aria-hidden="true">.</span></h1>
+        <h1 id="hero-title" style="--chars:8">VAG Service<span class="period" aria-hidden="true">.</span></h1>
         <p class="hero-statement">Ремонт і технічне обслуговування</p>
         <p class="hero-description">вулиця Київська, 82, Біла Церква, Київська область, Україна, 09100</p>
         <div class="actions">
@@ -480,7 +482,7 @@
             </article>
           
             <article class="service-card"><h3>Ремонт трансмісії</h3>
-              <p>Відновлення працездатності вузлів коробки передач та карданного вала.</p>
+              <p>Відновлення працездатності вузлів, що передають крутний момент від двигуна до коліс.</p>
               <a class="text-link service-phone" href="tel:+380938725300">Ціну уточнюйте за телефоном <svg class="direction-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
             </article>
           
@@ -490,12 +492,12 @@
             </article>
           
             <article class="service-card"><h3>Заміна гальмівних колодок</h3>
-              <p>Встановлення нових гальмівних колодок для забезпечення ефективного гальмування.</p>
+              <p>Зняття зношених елементів гальмівної системи та встановлення нових для ефективного гальмування.</p>
               <a class="text-link service-phone" href="tel:+380938725300">Ціну уточнюйте за телефоном <svg class="direction-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
             </article>
           
             <article class="service-card"><h3>Заміна зчеплення</h3>
-              <p>Демонтаж зношеного та встановлення нового комплекту зчеплення.</p>
+              <p>Демонтаж старого та встановлення нового механізму для перемикання передач і передачі крутного моменту.</p>
               <a class="text-link service-phone" href="tel:+380938725300">Ціну уточнюйте за телефоном <svg class="direction-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
             </article>
           
@@ -514,7 +516,7 @@
           <div class="rating-summary">
             <div class="rating-score">
               <div class="rating-number">4,5<span>/5</span></div>
-              <div class="stars" aria-label="Оцінка 4,5 із 5">★★★★<span>★</span></div>
+              <span class="stars" role="img" aria-label="Оцінка 4,5 із 5"><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg></span>
             </div>
             <p>195 відгуків</p>
             <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=VAG+Service&amp;query_place_id=ChIJfw3FZgpD00ARceos-dhauII" target="_blank" rel="noopener noreferrer">Оцінка в Google Maps <svg class="direction-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
@@ -524,30 +526,30 @@
               <article class="review-card">
                 <div class="review-person">
                   <span class="review-avatar" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg></span>
-                  <div><span class="review-person-label">Клієнт Google Maps</span><span class="review-paraphrase">5 / 5</span><span class="review-paraphrase">2025-07-01</span></div>
+                  <div><span class="review-person-label">Клієнт Google Maps</span><span class="stars" role="img" aria-label="Оцінка 5 із 5"><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg></span><span class="review-paraphrase">2025-12-05</span></div>
                 </div>
                 
-                <p>Почув глухий стукіт з передньої підвіски, звернувся на діагностику. Майстри оперативно виявили причину — зношені опори амортизаторів і розбиті втулки стабілізатора. Погодили перелік робіт, запчастини замовили самостійно. Все замінили швидко, після ремонту авто стало набагато стабільнішим на дорозі. Надійний підхід, без зайвих розмов — рекомендую</p>
+                <p class="review-text">Tiguan 2021 (CHHB) був на обслуговувані у хлопців на VAG Service. Був позитивно вражений якістю проведених робіт, який був підкріплений та прокоментований у фото та відео репортах + коментарі з порадами що потрібно замінити. Клієнтоорієнтований чесний сервіс, дотримувались обговорених строків. Так тримати хлопці, Біла Церква має небагато таких СТО з таким детальним відношенням до автомобілів :-)</p>
                 <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=VAG+Service&amp;query_place_id=ChIJfw3FZgpD00ARceos-dhauII" target="_blank" rel="noopener noreferrer">Google Maps <svg class="direction-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
               </article>
             
               <article class="review-card">
                 <div class="review-person">
                   <span class="review-avatar" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg></span>
-                  <div><span class="review-person-label">Клієнт Google Maps</span><span class="review-paraphrase">5 / 5</span><span class="review-paraphrase">2025-07-30</span></div>
+                  <div><span class="review-person-label">Клієнт Google Maps</span><span class="stars" role="img" aria-label="Оцінка 5 із 5"><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg></span><span class="review-paraphrase">2025-07-01</span></div>
                 </div>
                 
-                <p>Почалися ривки при перемиканні передач, ще й шум з коробки. На сервісі проблема в трансмісії. Залишив авто на кілька днів, зробили повну діагностику, поміняли зношені деталі. Після ремонту їде плавно, переключення норм. Задоволений, хоч вийшло не дешево...</p>
+                <p class="review-text">Почув глухий стукіт з передньої підвіски, звернувся на діагностику. Майстри оперативно виявили причину — зношені опори амортизаторів і розбиті втулки стабілізатора. Погодили перелік робіт, запчастини замовили самостійно. Все замінили швидко, після ремонту авто стало набагато стабільнішим на дорозі. Надійний підхід, без зайвих розмов — рекомендую</p>
                 <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=VAG+Service&amp;query_place_id=ChIJfw3FZgpD00ARceos-dhauII" target="_blank" rel="noopener noreferrer">Google Maps <svg class="direction-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
               </article>
             
               <article class="review-card">
                 <div class="review-person">
                   <span class="review-avatar" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg></span>
-                  <div><span class="review-person-label">Клієнт Google Maps</span><span class="review-paraphrase">5 / 5</span><span class="review-paraphrase">2025-07-30</span></div>
+                  <div><span class="review-person-label">Клієнт Google Maps</span><span class="stars" role="img" aria-label="Оцінка 5 із 5"><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg></span><span class="review-paraphrase">2025-10-23</span></div>
                 </div>
                 
-                <p>Приїхав через стуки в ходовій виявили зношені амортизатори і втулки стабілізатора. Частину запчастин довелося чекати пару днів, але сам ремонт зробили якісно. Після заміни авто стало набагато м’якше й тихіше на дорозі. Не ідеально по термінах, але результатом задоволений</p>
+                <p class="review-text">Маю Мегана буксувало зчеплення оберти ростуть, а машина не їде. Перевірили, замінили комплект, тепер усе працює як треба. Педаль м’яка, передачі чіткі. Зробили швидко, без зайвих слів — довіряти можна.</p>
                 <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=VAG+Service&amp;query_place_id=ChIJfw3FZgpD00ARceos-dhauII" target="_blank" rel="noopener noreferrer">Google Maps <svg class="direction-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
               </article>
             
