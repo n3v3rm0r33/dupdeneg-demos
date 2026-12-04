@@ -1,6 +1,10 @@
 // Довгі відгуки згорнуті до однакової висоти; кнопка розгортає повний текст.
 for (const text of document.querySelectorAll(".review-text")) {
-  if (text.scrollHeight <= text.clientHeight + 2) continue;
+  const line = parseFloat(getComputedStyle(text).lineHeight) || 24;
+  if (text.scrollHeight - text.clientHeight < line / 2) {  // влазить «тютілька в тютільку»: без кнопки
+    text.classList.add("is-open");
+    continue;
+  }
   const button = document.createElement("button");
   button.type = "button";
   button.className = "review-more";
