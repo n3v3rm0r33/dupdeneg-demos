@@ -85,3 +85,11 @@
 }
 /* Заголовок не ширший за колонку: найдовше слово (--chars, з шаблону) вміщається цілим. */
 .hero-copy{container-type:inline-size}.hero h1{font-size:min(var(--h1),calc(100cqi / (var(--chars,1) * .82)))}
+/* Зірки оцінки (SVG): заповнені — акцент, решта — приглушені. */
+.stars{display:inline-flex;gap:2px;letter-spacing:0;font-size:inherit}.stars .star{inline-size:1em;block-size:1em;fill:var(--muted);stroke:none;opacity:.45}.stars .star.is-on{fill:var(--accent);opacity:1}
+.rating-score .stars{font-size:var(--card-title)}.review-person .stars{display:flex;font-size:.85rem;margin-top:4px}
+/* Однаковий ритм карток: до 8 рядків тексту, далі «Читати повністю». */
+.review-list .review-card > p.review-text{flex:0 1 auto;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:8;line-clamp:8;overflow:hidden}
+.review-list .review-card > p.review-text.is-open{display:block;-webkit-line-clamp:unset;line-clamp:none}
+.review-more{align-self:flex-start;margin-top:var(--s3);padding:0;min-height:44px;background:none;border:0;color:var(--ink);font:inherit;font-size:var(--small);font-weight:700;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.review-list .review-card > .text-link{margin-top:auto;padding-top:var(--s5)}
