@@ -2,6 +2,7 @@
 
 
 
+
 <!doctype html>
 <html lang="uk">
 <head>
@@ -20,6 +21,7 @@
   <link rel="stylesheet" href="assets/site.css">
   
   <script src="assets/gallery.js" defer></script>
+  <script src="assets/reviews.js" defer></script>
   
 </head>
 <body>
@@ -44,7 +46,7 @@
     <section class="hero container" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow"><span class="square" aria-hidden="true"></span>Автосервіс · Київ</p>
-        <h1 id="hero-title">РЕМГРАНД МОТОРС КОРПОРЕЙШЕН<span class="period" aria-hidden="true">.</span></h1>
+        <h1 id="hero-title" style="--chars:12">РЕМГРАНД МОТОРС КОРПОРЕЙШЕН<span class="period" aria-hidden="true">.</span></h1>
         <p class="hero-statement">Ремонт і технічне обслуговування</p>
         <p class="hero-description">5474060, 50.3397680, 30, вулиця Передова, 1, Київ, Україна, 03131</p>
         <div class="actions">
@@ -521,7 +523,7 @@
             </article>
           
             <article class="service-card"><h3>Діагностика ходової</h3>
-              <p>Перевірка стану деталей підвіски та ходової частини для виявлення несправностей.</p>
+              <p>Перевірка стану елементів підвіски та ходової частини для виявлення несправностей.</p>
               <a class="text-link service-phone" href="tel:+380974630606">Ціну уточнюйте за телефоном <svg class="direction-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
             </article>
           
@@ -545,7 +547,7 @@
           <div class="rating-summary">
             <div class="rating-score">
               <div class="rating-number">4,5<span>/5</span></div>
-              <div class="stars" aria-label="Оцінка 4,5 із 5">★★★★<span>★</span></div>
+              <span class="stars" role="img" aria-label="Оцінка 4,5 із 5"><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg></span>
             </div>
             <p>69 відгуків</p>
             <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%90%D0%B2%D1%82%D0%BE%D1%81%D0%B5%D1%80%D0%B2%D1%96%D1%81+%22%D0%A0%D0%95%D0%9C%D0%93%D0%A0%D0%90%D0%9D%D0%94+%D0%9C%D0%9E%D0%A2%D0%9E%D0%A0%D0%A1+%D0%9A%D0%9E%D0%A0%D0%9F%D0%9E%D0%A0%D0%95%D0%99%D0%A8%D0%95%D0%9D%22&amp;query_place_id=ChIJqSKYvrbN1EARomSIZhcsvKk" target="_blank" rel="noopener noreferrer">Оцінка в Google Maps <svg class="direction-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
@@ -555,30 +557,30 @@
               <article class="review-card">
                 <div class="review-person">
                   <span class="review-avatar" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg></span>
-                  <div><span class="review-person-label">Клієнт Google Maps</span><span class="review-paraphrase">5 / 5</span><span class="review-paraphrase">2021-06-25</span></div>
+                  <div><span class="review-person-label">Клієнт Google Maps</span><span class="stars" role="img" aria-label="Оцінка 5 із 5"><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg></span><span class="review-paraphrase">2021-06-25</span></div>
                 </div>
                 
-                <p>Подъехал с проблемой ошибка заряда батареи, на СТО не было света , но никого это не остановило. Мастер провёл диагностику и быстро выяснил в чем причина ,(заменил один провод от ксенона котрый поплавился и перекрыл контакт) и все заработало . Спасибо за честность , ведь можно было все свалить на генератор и перебрать всю электрику за все деньги мира , но мастер был честен и это ценно 👍</p>
+                <p class="review-text">Подъехал с проблемой ошибка заряда батареи, на СТО не было света , но никого это не остановило. Мастер провёл диагностику и быстро выяснил в чем причина ,(заменил один провод от ксенона котрый поплавился и перекрыл контакт) и все заработало . Спасибо за честность , ведь можно было все свалить на генератор и перебрать всю электрику за все деньги мира , но мастер был честен и это ценно 👍</p>
                 <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%90%D0%B2%D1%82%D0%BE%D1%81%D0%B5%D1%80%D0%B2%D1%96%D1%81+%22%D0%A0%D0%95%D0%9C%D0%93%D0%A0%D0%90%D0%9D%D0%94+%D0%9C%D0%9E%D0%A2%D0%9E%D0%A0%D0%A1+%D0%9A%D0%9E%D0%A0%D0%9F%D0%9E%D0%A0%D0%95%D0%99%D0%A8%D0%95%D0%9D%22&amp;query_place_id=ChIJqSKYvrbN1EARomSIZhcsvKk" target="_blank" rel="noopener noreferrer">Google Maps <svg class="direction-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
               </article>
             
               <article class="review-card">
                 <div class="review-person">
                   <span class="review-avatar" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg></span>
-                  <div><span class="review-person-label">Клієнт Google Maps</span><span class="review-paraphrase">5 / 5</span><span class="review-paraphrase">2021-08-03</span></div>
+                  <div><span class="review-person-label">Клієнт Google Maps</span><span class="stars" role="img" aria-label="Оцінка 5 із 5"><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg></span><span class="review-paraphrase">2021-08-03</span></div>
                 </div>
                 
-                <p>Дуже гарний сервіс та порядні висококваліфіковані працівники. Відремонтували нам авто за декілька годин і наша ластівка полетіла. У РеалАвто є послуга замовлення деталей з доставкою. Знайшли причину поломки, замовили деталі, відремонтували авто. Все дуже швидко і якісно.</p>
+                <p class="review-text">Дуже гарний сервіс та порядні висококваліфіковані працівники. Відремонтували нам авто за декілька годин і наша ластівка полетіла. У РеалАвто є послуга замовлення деталей з доставкою. Знайшли причину поломки, замовили деталі, відремонтували авто. Все дуже швидко і якісно.</p>
                 <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%90%D0%B2%D1%82%D0%BE%D1%81%D0%B5%D1%80%D0%B2%D1%96%D1%81+%22%D0%A0%D0%95%D0%9C%D0%93%D0%A0%D0%90%D0%9D%D0%94+%D0%9C%D0%9E%D0%A2%D0%9E%D0%A0%D0%A1+%D0%9A%D0%9E%D0%A0%D0%9F%D0%9E%D0%A0%D0%95%D0%99%D0%A8%D0%95%D0%9D%22&amp;query_place_id=ChIJqSKYvrbN1EARomSIZhcsvKk" target="_blank" rel="noopener noreferrer">Google Maps <svg class="direction-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
               </article>
             
               <article class="review-card">
                 <div class="review-person">
                   <span class="review-avatar" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg></span>
-                  <div><span class="review-person-label">Клієнт Google Maps</span><span class="review-paraphrase">5 / 5</span><span class="review-paraphrase">2021-11-16</span></div>
+                  <div><span class="review-person-label">Клієнт Google Maps</span><span class="stars" role="img" aria-label="Оцінка 5 із 5"><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg class="star is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg></span><span class="review-paraphrase">2021-11-16</span></div>
                 </div>
                 
-                <p>Нормальный сервис) Большое спасибо вам Сергей Глухов за быстро найденную причину поломки и её качественное устронение) могу советовать вас, по электрике он Гуру)). Самое главное не торопить его)))</p>
+                <p class="review-text">Нормальный сервис) Большое спасибо вам Сергей Глухов за быстро найденную причину поломки и её качественное устронение) могу советовать вас, по электрике он Гуру)). Самое главное не торопить его)))</p>
                 <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%90%D0%B2%D1%82%D0%BE%D1%81%D0%B5%D1%80%D0%B2%D1%96%D1%81+%22%D0%A0%D0%95%D0%9C%D0%93%D0%A0%D0%90%D0%9D%D0%94+%D0%9C%D0%9E%D0%A2%D0%9E%D0%A0%D0%A1+%D0%9A%D0%9E%D0%A0%D0%9F%D0%9E%D0%A0%D0%95%D0%99%D0%A8%D0%95%D0%9D%22&amp;query_place_id=ChIJqSKYvrbN1EARomSIZhcsvKk" target="_blank" rel="noopener noreferrer">Google Maps <svg class="direction-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
               </article>
             
@@ -600,8 +602,7 @@
       <div><dt>ПН–ПТ</dt><dd>09:00 to 19:00</dd></div><div><dt>СБ</dt><dd>09:00 to 18:00</dd></div><div><dt>НД</dt><dd>Зачинено</dd></div>
     </dl>
   
-            <a class="button secondary" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%90%D0%B2%D1%82%D0%BE%D1%81%D0%B5%D1%80%D0%B2%D1%96%D1%81+%22%D0%A0%D0%95%D0%9C%D0%93%D0%A0%D0%90%D0%9D%D0%94+%D0%9C%D0%9E%D0%A2%D0%9E%D0%A0%D0%A1+%D0%9A%D0%9E%D0%A0%D0%9F%D0%9E%D0%A0%D0%95%D0%99%D0%A8%D0%95%D0%9D%22&amp;query_place_id=ChIJqSKYvrbN1EARomSIZhcsvKk" target="_blank" rel="noopener noreferrer">Відкрити картку СТО <svg class="direction-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-            <a class="button secondary" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%90%D0%B2%D1%82%D0%BE%D1%81%D0%B5%D1%80%D0%B2%D1%96%D1%81+%22%D0%A0%D0%95%D0%9C%D0%93%D0%A0%D0%90%D0%9D%D0%94+%D0%9C%D0%9E%D0%A2%D0%9E%D0%A0%D0%A1+%D0%9A%D0%9E%D0%A0%D0%9F%D0%9E%D0%A0%D0%95%D0%99%D0%A8%D0%95%D0%9D%22&amp;query_place_id=ChIJqSKYvrbN1EARomSIZhcsvKk" target="_blank" rel="noopener noreferrer">Відкрити мапу <svg class="direction-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <a class="button secondary" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%90%D0%B2%D1%82%D0%BE%D1%81%D0%B5%D1%80%D0%B2%D1%96%D1%81+%22%D0%A0%D0%95%D0%9C%D0%93%D0%A0%D0%90%D0%9D%D0%94+%D0%9C%D0%9E%D0%A2%D0%9E%D0%A0%D0%A1+%D0%9A%D0%9E%D0%A0%D0%9F%D0%9E%D0%A0%D0%95%D0%99%D0%A8%D0%95%D0%9D%22&amp;query_place_id=ChIJqSKYvrbN1EARomSIZhcsvKk" target="_blank" rel="noopener noreferrer">Відкрити в Google Maps <svg class="direction-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
           </div>
           
             <div class="map-frame">
