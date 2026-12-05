@@ -92,3 +92,25 @@
 .review-list .review-card > p.review-text.is-open{display:block;-webkit-line-clamp:unset;line-clamp:none}
 .review-more{align-self:flex-start;margin-top:var(--s3);padding:0;min-height:44px;background:none;border:0;color:var(--ink);font:inherit;font-size:var(--small);font-weight:700;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 .review-list .review-card > .text-link{margin-top:auto;padding-top:var(--s5)}
+
+/* Перший екран на телефоні в дусі lev24.pages.dev і clifford-sto.pages.dev: телефон у шапці, рядок «вид · місто / вулиця»,
+   величезна назва в кольорі акценту, великий підзаголовок великими літерами, одна головна кнопка, фото без підпису. */
+.hero-eyebrow .hero-place::before{content:"·";margin-right:var(--s3)}
+@media(max-width:699px){
+.header{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:var(--s4)}
+.header nav{grid-column:1/-1}
+.header-phone{display:inline-flex;font-size:1.0625rem;min-height:44px;gap:var(--s2);white-space:nowrap;border-bottom:2px solid currentColor}
+.brand>span{letter-spacing:.22em}
+.hero{padding-top:var(--s10);gap:var(--s10)}
+.hero .hero-eyebrow{justify-content:space-between;gap:var(--s4);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.hero-eyebrow .square,.hero-eyebrow .hero-place::before{display:none}
+.hero-eyebrow .hero-place{text-align:right}
+.hero h1{--h1:clamp(3.75rem,18vw,6rem);color:var(--accent);margin-top:var(--s8)}
+.hero h1{font-size:min(var(--h1),calc(100cqi / var(--fit,calc(var(--chars,1) * .82))))}
+.hero h1 .period{color:var(--ink)}
+.hero-statement{font-size:clamp(2.25rem,11vw,3.25rem);line-height:.95;text-transform:uppercase;letter-spacing:-.01em;margin-top:var(--s8)}
+.hero-description{font-size:1.125rem;line-height:1.55;margin-block:var(--s8)}
+.hero .actions .route.secondary{display:none}
+.hero .button.cta{min-height:64px;font-size:1.0625rem;padding-inline:var(--s6)}
+.figure-top{display:none}
+}
